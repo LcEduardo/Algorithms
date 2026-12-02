@@ -25,5 +25,4 @@ while ($low <= $high) {
     }
 }
 
-echo "null";
-return 0;
+return null;
