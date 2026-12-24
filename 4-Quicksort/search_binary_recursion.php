@@ -1,15 +1,12 @@
 <?php
 
-// caso-base = 1 elemento 
-// caso recursivo = metade maior da lista ou menor
-
 function searchBinary($list, $target, $high,  $low = 0) {
-    $mid = (int) floor(($low + $high) / 2);
-    var_dump($mid);
 
     if ($low > $high) {
         return null;
     }
+
+    $mid = (int) floor(($low + $high) / 2);
 
     if ($list[$mid] === $target) {
         return $mid;
@@ -26,8 +23,6 @@ function searchBinary($list, $target, $high,  $low = 0) {
 
         return $element;
     }
-
-    return null;
 }
 
 $list = [1,2,3,4,5,6,7,8,9, 10, 11, 12];
