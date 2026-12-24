@@ -2,21 +2,21 @@
 
 // find the biggest value in a list
 
-$list = [1, 5];
-
 function biggest($list) {
-
-    if (count($list) == 1) {
-        return $first;
-    }
-
+    echo "chamada\n";
     $first = array_shift($list);
 
-    if ($first > biggest($list)) {
+    if (count($list) < 1) {
         return $first;
     }
 
-    return biggest($list);
+    $biggestOfRest = biggest($list);
+
+    if ($first > $biggestOfRest) {
+        return $first;
+    }
+
+    return $biggestOfRest;
 }
 
-echo biggest($list);
+echo biggest([1, 2, 3, 4, 5]);
